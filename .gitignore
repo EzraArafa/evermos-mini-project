@@ -1,0 +1,13 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Uploads
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Environment Variables
+.env
